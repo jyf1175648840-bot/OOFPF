@@ -187,6 +187,3 @@ Use ```list-habits``` to view all habits
 Ensure system time is correct
 
 Don't skip dates when using ```complete``` command
-
-## 🙏 Acknowledgments
-Thank You!
